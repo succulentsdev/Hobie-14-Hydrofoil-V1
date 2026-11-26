@@ -20,9 +20,12 @@ Design prototype. Not water-tested. The first gate before building is a towed si
 
 Open `hobie14_hydrofoils.scad` in OpenSCAD. `view_mode` picks `full_assembly`, `mount_detail`, or `foils_only`. Set `export_part` to export one part as STL: `mount`, `main_foil`, `rudder_tfoil`, or `frame` (port side).
 
-## Files needed
+## Files
 
-The assembly pulls in two companion files: `HobieFoilBracket.scad` (mounts, airfoil and strut sections) and `hobie14_hulls.scad` (hulls and rig). Both are needed to render or export anything. They will be added here when available.
+- `hobie14_hydrofoils.scad` — the assembly
+- `HobieFoilBracket.scad` — mounts, airfoil and strut sections
+- `hobie14_hulls.scad` — hulls and rig, reference geometry
+- `hobie14_hydrofoils.stl` — the assembly as STL: frame, mounts, main foils, rudder T-foils. The hulls and rig are not in the STL because the hull mesh is not a closed solid and OpenSCAD drops it on export. The waterline plate is left out on purpose.
 
 ## License
 
