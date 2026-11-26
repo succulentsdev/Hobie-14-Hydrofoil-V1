@@ -4,6 +4,8 @@ Parametric OpenSCAD model of a hydrofoil conversion for a Hobie 14 Turbo catamar
 
 ![Main J-foils in blue with pylon collar mounts in red, rudder T-foils in orange, foils-only view](hobie14_foils_only.png)
 
+![Full assembly from the side at water level: hull, crossbars, and the J-foil hanging below](hobie14_full.png)
+
 ## What it is
 
 Surface-piercing main foils on the front pylons plus T-foil elevators on the rear rudders. Three main foil variants in one file, picked with `main_type`:
