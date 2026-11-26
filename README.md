@@ -30,6 +30,8 @@ Open `hobie14_hydrofoils.scad` in OpenSCAD. `view_mode` picks `full_assembly`, `
 - `HobieFoilBracket.scad` — mounts, airfoil and strut sections
 - `hobie14_hulls.scad` — hulls and rig, reference geometry
 - `hobie14_hydrofoils.stl` — the assembly as STL: frame, mounts, main foils, rudder T-foils. The hulls and rig are not in the STL because the hull mesh is not a closed solid and OpenSCAD drops it on export. The waterline plate is left out on purpose.
+- `hobie14_hydrofoils_full.stl` — everything in one file: the assembly above plus the hulls and rig (23,841 triangles, bounds 177.0 x 148.0 x 289.6 in). Built by `merge_full.py` (needs trimesh + networkx), which reads the hull mesh directly and merges it with the OpenSCAD export. The hull mesh is stored as a vertex soup with no shared vertices, so CGAL reads it as unclosed even though the two hulls are watertight once the duplicates are merged. Click either STL on GitHub for the 3D view.
+- `merge_full.py` — the script that builds the full STL.
 
 ## License
 
